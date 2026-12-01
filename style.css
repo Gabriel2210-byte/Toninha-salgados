@@ -1,0 +1,403 @@
+body, h1, h2, h3, p, ul, li, a{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    font-family: "Nunito", Helvetica, Arial, sans-serif;
+    color: #222222;
+}
+
+ul{
+    list-style: none;
+}
+
+a{
+    text-decoration: none;
+}
+
+img{
+    display: block;
+    max-width: 100%;
+}
+
+*{
+    box-sizing: border-box;
+}
+
+  
+
+    .superinfo-bg{
+        background: #be6021;
+        color: rgb(24, 24, 24);
+    }
+
+     .superinfo{
+        max-width: 960px;
+        margin: 0 auto;
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        padding: 10px;
+     }
+
+     .superinfo p, .superinfo a{
+        margin: 0 10px 10px 10px;
+     }
+
+    .superinfo a{
+        color: #190ae6;
+    }
+
+
+    .menu-bg{
+        background: #e6ee78;
+    }
+
+    .menu{
+        max-width: 960px;
+        margin: 0 auto;
+        padding: 15px 0x;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .menu a{
+        color: #3700ff;
+    }
+
+    .menu-logo a{
+        font-size: 2.22em;
+        font-weight: bold;
+        margin: 10px 10px;
+    }
+
+    .menu-nav ul {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+     }
+
+     .menu-nav a{
+        font-size: 1.22em;
+        display: block;
+        padding: 10px 15px;
+     }
+
+     .menu-nav a:hover{
+        background: #3700ff;
+        color: #ffffff;
+        border-radius: 5px;
+     }
+
+     .introducao {
+        font-size: 4em;
+        line-height: 1.2;
+        max-width: 960px;
+        margin: 60px auto;
+        padding: 0px 0px;
+        background: #aa8f84;
+         border-top: 3px solid #111111;
+        border-bottom: 3px solid #111111;
+     }
+
+     .descriçao {
+        font-size: 3em;
+        line-height: 1.2;
+        max-width: 960px;
+        background: #aa8f84;
+        margin: 0 auto 60px auto;
+         border-top: 3px solid #111111;
+        border-bottom: 3px solid #111111;
+    }
+
+
+
+     .sobre { 
+        border-top: 3px solid #111111;
+        border-bottom: 3px solid #111111;
+        margin: 0 auto;
+        padding: 20px;
+        display: flex;
+        flex-wrap: wrap;
+        max-width: 960px;
+        background: #aa8f84;
+    }
+
+    .sobre-info {
+        flex: 2 1 300px;
+        margin: 0 10px;
+    }
+
+    .sobre-info h1{
+       font-size: 2.22em;
+       margin-bottom: .5em;
+       background: #aa8f84;
+    }
+
+    .banner-info {
+       flex: 1;
+       margin: 0 10px;
+    }
+
+    .sobre-img{
+        max-width: 960px;
+        margin: 0 auto;
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .produtos {
+        border-top: 3px solid #111111;
+        border-bottom: 3px solid #111111;
+        margin: 0 auto;
+        padding: 20px;
+        justify-content: center;
+        display: flex;
+        flex-wrap: wrap;
+        max-width: 960px;
+        background: #aa8f84;
+    }
+
+      .produtos-info{
+        flex: 2 1 300px;
+        margin: 0 10px;
+        max-width: 960px;}
+
+
+      .salgados-img{
+        max-width: 960px;
+        margin: 0 auto;
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 20px;
+        flex: 2 1 300px;
+        margin: 0 10px;
+        
+    }
+
+
+
+     .pao_caseirinho-img{
+        max-width: 960px;
+        margin: 0 auto;
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 20px;
+        flex: 2 1 300px;
+        margin: 0 10px;
+    }
+
+    .produtos h1{
+        font-size: 2.22em;
+        margin-bottom: .5em;
+        max-width: 960px;
+       background: #aa8f84;
+     }
+
+     .produtos p{
+         font-size: 1.22em;
+         line-height: 1.5;
+         margin-bottom: 1em;
+         max-width: 960px;
+         flex-wrap: wrap;
+         background: #aa8f84;
+     }
+
+     .produtos-container{
+        flex: 2 1 175px;
+        margin: 10px;
+        align-items: flex-end;
+     }
+     
+
+     .produtos-container h2{
+         font-size: 2.22em;
+         line-height: 1.5;
+         margin-bottom: 1em; 
+         margin: 0 10px 10px 10px;
+         max-width: 960px;
+         flex-wrap: wrap;
+         border-top: 3px solid #111111;
+         border-bottom: 3px solid #111111;
+     }
+
+   
+
+     .produtos-container li{
+        font-size: 2em;
+        margin-bottom: 1em;
+        max-width: 960px;
+        flex-wrap: wrap;
+        border-top: 3px solid #111111;
+        border-bottom: 3px solid #111111;
+     }
+    
+
+     .produtos-container h3{
+        font-size: 1.5em;
+        margin-bottom: 1em;
+        max-width: 960px;
+        flex-wrap: wrap;
+        background: #aa8f84;    
+        margin: 0 10px 10px 10px;
+    }
+
+
+     @media (max-width: 800px) {
+        .produtos{
+            padding-left: 10px;
+            padding-right: 10px;
+        }
+    }
+
+
+    .qualidade {
+        max-width: 960px;
+        margin: 0 auto;
+        flex-wrap: wrap;
+        background: #aa8f84;
+        border-top: 3px solid #111111;
+        border-bottom: 3px solid #111111;
+        
+    }
+
+    .qualidade h1{
+        font-size: 2.22em;
+        margin-bottom: .5em;
+        max-width: 960px;
+        flex-wrap: wrap;
+        background: #aa8f84;
+        margin: 0 10px 10px 10px;
+        padding: 10px 0px;
+     }
+
+     .qualidade p{
+         font-size: 1.22em;
+         line-height: 1.5;
+         margin-bottom: 1em;
+         flex-wrap: wrap;
+         background: #aa8f84;
+         margin: 0 10px 10px 10px;
+     }
+
+     .contato {
+        max-width: 960px;
+        margin: 0 auto;
+        flex-wrap: wrap;
+        background: #aa8f84;
+        border-top: 3px solid #111111;
+        border-bottom: 3px solid #111111;
+    }
+
+     .contato-info h1{
+        font-size: 2.22em;
+        margin-bottom: .5em;
+        flex-wrap: wrap;
+        background: #aa8f84;
+        margin: 0 10px 10px 10px;
+     }
+
+     .contato-info p{
+         font-size: 1.5em;
+         line-height: 1.5;
+         margin-bottom: 1em;
+         flex-wrap: wrap;
+         background: #aa8f84;
+         margin: 0 10px 10px 10px;
+     }
+
+     .contato-info ul{
+        font-size: 1.5em;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        background: #aa8f84;
+        margin: 0 10px 10px 10px;
+     }
+
+
+
+     .novos_clientes {
+        max-width: 960px;
+        margin: 0 auto;
+        flex-wrap: wrap;
+        background: #aa8f84;
+        border-top: 3px solid #111111;
+        border-bottom: 3px solid #111111;
+    }
+
+     .novos_clientes-info h1{
+        font-size: 2em;
+        margin-bottom: .5em;
+        flex-wrap: wrap;
+        background: #aa8f84;
+        margin: 0 10px 10px 10px;
+     }
+
+     .novos_clientes-info p{
+         font-size: 1.5em;
+         margin-bottom: 1em;
+         flex-wrap: wrap;
+         background: #aa8f84;
+         margin: 0 10px 10px 10px;
+     } 
+
+     .novos_clientes-info form{
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        background: #aa8f84;
+     }
+
+     .novos_clientes li{
+        font-size: 1em;
+        flex-wrap: wrap;
+        background: #aa8f84;
+        margin: 0 25px 25px 25px;
+        }
+
+
+     .novos_clientes li{
+        content: '';
+        width: 6px;
+        height: 6px;
+        border-radius: 50%;
+        }
+
+     .novos_clientes li label{
+        font-size: 1.5em;
+        flex-wrap: wrap;
+        background: #aa8f84;
+        margin: 0 10px 10px 10px;
+        }
+
+
+     .novos_clientes input, textarea{
+        font-size: 1.5em;
+        flex-wrap: wrap;
+        background: #faf9f8;
+        margin: 0 10px 0 20px;
+        }
+
+     .novos_clientes li span{
+        font-size: 1.5em;
+        flex-wrap: wrap;
+        background: #faf9f8;
+        margin: 0 10px 0 20px;
+        }
+
+
+        .footer-bg {
+            max-width: 960px;
+            margin: 0 auto;
+            flex-wrap: wrap;
+            background: #be6021;
+            color: rgb(24, 24, 24);
+        }
